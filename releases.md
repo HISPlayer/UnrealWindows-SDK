@@ -1,7 +1,7 @@
 # HISPlayer Unreal Windows SDK Release Notes
 
 ### Version 2.12.0
-##### December 1, 2026
+##### December 11, 2026
 - [**Improvement**] Improved video rendering stability for Windows with DirectX11.
 
 ### Version 2.11.0
